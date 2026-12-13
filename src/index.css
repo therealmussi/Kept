@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --kept-background: #2a1b4d;
+  --kept-surface: #36245f;
+  --kept-elevated: #43306f;
+  --kept-border: #5a438f;
+  --kept-primary: #b79cff;
+  --kept-primary-hover: #cbb6ff;
+  --kept-accent: #ffc857;
+  --kept-success: #5ed6a0;
+  --kept-danger: #ff6b7a;
+  --kept-text-primary: #f4efff;
+  --kept-text-secondary: #b8aadb;
+
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-background font-sans text-text-primary antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+
+  ::selection {
+    background-color: var(--kept-primary);
+    color: var(--kept-background);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--kept-primary);
+    outline-offset: 2px;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--kept-text-primary);
+    -webkit-box-shadow: 0 0 0 1000px var(--kept-elevated) inset;
+    transition: background-color 9999s ease-in-out 0s;
+  }
+}
+
+@layer utilities {
+  .pb-safe-nav {
+    padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+  }
+  .pt-safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+}
