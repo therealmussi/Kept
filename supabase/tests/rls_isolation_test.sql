@@ -17,6 +17,10 @@ create temp table test_results (
   detail text
 );
 
+-- The script runs as postgres but asserts run as `authenticated`;
+-- give that role access to the results table.
+grant select, insert, update, delete on test_results to authenticated;
+
 -- Fixed test identities.
 \set user_a '11111111-1111-1111-1111-111111111111'
 \set user_b '22222222-2222-2222-2222-222222222222'
@@ -26,6 +30,13 @@ create temp table test_results (
 -- and one row of data each, inserted as the service/postgres role.
 -- ---------------------------------------------------------------------------
 begin;
+
+-- Idempotency: remove any leftovers from a previous run of this script.
+delete from storage.objects where bucket_id = 'documents' and (
+  name like '11111111-1111-1111-1111-111111111111/%'
+  or name like '22222222-2222-2222-2222-222222222222/%'
+);
+delete from auth.users where id in (:'user_a', :'user_b');
 
 insert into auth.users (
   id, aud, role, email, encrypted_password, email_confirmed_at,
