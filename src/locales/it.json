@@ -1,0 +1,112 @@
+{
+  "app": {
+    "name": "Kept",
+    "tagline": "Non perdere mai più un documento",
+    "taglineAlt": "Ricevute, garanzie e scadenze, in ordine"
+  },
+  "common": {
+    "loading": "Caricamento…",
+    "cancel": "Annulla",
+    "back": "Indietro",
+    "email": "Email",
+    "password": "Password",
+    "comingSoon": "In arrivo",
+    "addDocument": "Aggiungi documento"
+  },
+  "nav": {
+    "home": "Home",
+    "inbox": "Posta in arrivo",
+    "archive": "Archivio",
+    "ask": "Chiedi a Kept",
+    "settings": "Impostazioni"
+  },
+  "auth": {
+    "signInTitle": "Bentornato",
+    "signInSubtitle": "Accedi al tuo account Kept",
+    "signIn": "Accedi",
+    "signingIn": "Accesso in corso…",
+    "signUpTitle": "Crea il tuo account",
+    "signUpSubtitle": "Inizia a tenere al sicuro i tuoi documenti",
+    "signUp": "Registrati",
+    "signingUp": "Registrazione in corso…",
+    "continueWithGoogle": "Continua con Google",
+    "forgotPassword": "Password dimenticata?",
+    "noAccount": "Non hai un account?",
+    "haveAccount": "Hai già un account?",
+    "signUpLink": "Registrati",
+    "signInLink": "Accedi",
+    "checkEmailTitle": "Controlla la tua casella email",
+    "checkEmailBody": "Ti abbiamo inviato un link di conferma. Cliccalo per attivare il tuo account.",
+    "backToSignIn": "Torna all'accesso",
+    "resetTitle": "Reimposta la password",
+    "resetSubtitle": "Inserisci la tua email e ti invieremo un link per reimpostarla.",
+    "sendResetLink": "Invia link di reimpostazione",
+    "sending": "Invio in corso…",
+    "resetSentTitle": "Controlla la tua casella email",
+    "resetSentBody": "Se esiste un account per questa email, ti abbiamo inviato un link di reimpostazione.",
+    "newPasswordTitle": "Scegli una nuova password",
+    "newPasswordLabel": "Nuova password",
+    "updatePassword": "Aggiorna password",
+    "updating": "Aggiornamento in corso…",
+    "passwordUpdatedTitle": "Password aggiornata",
+    "passwordUpdatedBody": "La tua password è stata modificata. Tutto pronto!",
+    "linkInvalidTitle": "Questo link non è più valido",
+    "linkInvalidBody": "I link di reimpostazione della password scadono dopo un po'. Richiedine uno nuovo e riprova.",
+    "requestNewLink": "Richiedi un nuovo link",
+    "passwordMinLength": "Usa almeno 6 caratteri.",
+    "emailRequired": "Inserisci il tuo indirizzo email.",
+    "passwordRequired": "Inserisci la tua password."
+  },
+  "home": {
+    "title": "Cosa fare",
+    "emptyTitle": "Tutto tranquillo, per ora",
+    "emptyBody": "Nulla richiede la tua attenzione. Garanzie, resi e rinnovi compariranno qui come promemoria.",
+    "emptyAction": "Aggiungi il tuo primo documento"
+  },
+  "inbox": {
+    "title": "Posta in arrivo",
+    "emptyTitle": "La tua posta in arrivo è vuota",
+    "emptyBody": "Scatta una foto a una ricevuta o carica un PDF e Kept capirà cosa è e lo archivierà per te.",
+    "emptyAction": "Aggiungi un documento"
+  },
+  "archive": {
+    "title": "Archivio",
+    "emptyTitle": "Nessun documento archiviato",
+    "emptyBody": "Qui troveranno posto i documenti che vuoi tenere nascosti ma a portata di mano.",
+    "emptyAction": "Aggiungi un documento"
+  },
+  "ask": {
+    "title": "Chiedi a Kept",
+    "comingSoonBadge": "In arrivo",
+    "emptyTitle": "Chiedi qualsiasi cosa sui tuoi documenti",
+    "emptyBody": "Presto potrai fare domande come \"Quando scade la garanzia della mia lavatrice?\" e Kept risponderà indicando il documento esatto."
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "language": "Lingua",
+    "account": "Account",
+    "plan": "Piano",
+    "planFree": "Free",
+    "planFamily": "Family",
+    "planPro": "Pro",
+    "signOut": "Esci",
+    "dangerZone": "Zona pericolosa",
+    "deleteAccount": "Elimina account",
+    "deleteAccountBody": "Questa azione rimuoverà definitivamente il tuo account e tutti i tuoi documenti.",
+    "deleteAccountComingSoon": "L'eliminazione dell'account arriverà presto — per ora i tuoi dati restano al sicuro.",
+    "languageSaved": "Lingua aggiornata"
+  },
+  "toasts": {
+    "addDocumentComingSoon": "L'aggiunta di documenti arriva tra poco — resisti!",
+    "signedOut": "Sei uscito dal tuo account."
+  },
+  "errors": {
+    "generic": "Qualcosa è andato storto. Riprova.",
+    "invalidCredentials": "Email o password errate. Riprova.",
+    "emailInUse": "Esiste già un account con questa email.",
+    "emailNotConfirmed": "Prima conferma la tua email — controlla la casella.",
+    "weakPassword": "La password è troppo corta. Usa almeno 6 caratteri.",
+    "rateLimited": "Troppi tentativi. Attenda un momento e riprova.",
+    "network": "Impossibile raggiungere Kept in questo momento. Controlla la connessione e riprova."
+  }
+}

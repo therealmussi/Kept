@@ -1,0 +1,112 @@
+{
+  "app": {
+    "name": "Kept",
+    "tagline": "Never lose a document again",
+    "taglineAlt": "Receipts, warranties & deadlines, sorted"
+  },
+  "common": {
+    "loading": "Loading…",
+    "cancel": "Cancel",
+    "back": "Back",
+    "email": "Email",
+    "password": "Password",
+    "comingSoon": "Coming soon",
+    "addDocument": "Add document"
+  },
+  "nav": {
+    "home": "Home",
+    "inbox": "Inbox",
+    "archive": "Archive",
+    "ask": "Ask Kept",
+    "settings": "Settings"
+  },
+  "auth": {
+    "signInTitle": "Welcome back",
+    "signInSubtitle": "Sign in to your Kept account",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "signUpTitle": "Create your account",
+    "signUpSubtitle": "Start keeping your documents safe",
+    "signUp": "Sign up",
+    "signingUp": "Creating account…",
+    "continueWithGoogle": "Continue with Google",
+    "forgotPassword": "Forgot your password?",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "signUpLink": "Sign up",
+    "signInLink": "Sign in",
+    "checkEmailTitle": "Check your inbox",
+    "checkEmailBody": "We sent you a confirmation link. Click it to activate your account.",
+    "backToSignIn": "Back to sign in",
+    "resetTitle": "Reset your password",
+    "resetSubtitle": "Enter your email and we'll send you a reset link.",
+    "sendResetLink": "Send reset link",
+    "sending": "Sending…",
+    "resetSentTitle": "Check your inbox",
+    "resetSentBody": "If an account exists for that email, we've sent you a reset link.",
+    "newPasswordTitle": "Choose a new password",
+    "newPasswordLabel": "New password",
+    "updatePassword": "Update password",
+    "updating": "Updating…",
+    "passwordUpdatedTitle": "Password updated",
+    "passwordUpdatedBody": "Your password has been changed. You're all set!",
+    "linkInvalidTitle": "This link isn't valid anymore",
+    "linkInvalidBody": "Password reset links expire after a while. Request a new one and try again.",
+    "requestNewLink": "Request a new link",
+    "passwordMinLength": "Use at least 6 characters.",
+    "emailRequired": "Enter your email address.",
+    "passwordRequired": "Enter your password."
+  },
+  "home": {
+    "title": "What to do",
+    "emptyTitle": "All quiet for now",
+    "emptyBody": "Nothing needs your attention. Warranties, return windows and renewals will show up here as reminders.",
+    "emptyAction": "Add your first document"
+  },
+  "inbox": {
+    "title": "Inbox",
+    "emptyTitle": "Your inbox is empty",
+    "emptyBody": "Snap a receipt or upload a PDF and Kept will work out what it is and file it for you.",
+    "emptyAction": "Add a document"
+  },
+  "archive": {
+    "title": "Archive",
+    "emptyTitle": "Nothing archived yet",
+    "emptyBody": "Documents you want out of sight but close at hand will live here.",
+    "emptyAction": "Add a document"
+  },
+  "ask": {
+    "title": "Ask Kept",
+    "comingSoonBadge": "Coming soon",
+    "emptyTitle": "Ask anything about your documents",
+    "emptyBody": "Soon you'll be able to ask things like \"When does my washing machine warranty expire?\" and Kept will answer, citing the exact document."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "account": "Account",
+    "plan": "Plan",
+    "planFree": "Free",
+    "planFamily": "Family",
+    "planPro": "Pro",
+    "signOut": "Sign out",
+    "dangerZone": "Danger zone",
+    "deleteAccount": "Delete account",
+    "deleteAccountBody": "This will permanently remove your account and all your documents.",
+    "deleteAccountComingSoon": "Account deletion is coming soon — your data stays safe for now.",
+    "languageSaved": "Language updated"
+  },
+  "toasts": {
+    "addDocumentComingSoon": "Adding documents is coming next — hang tight!",
+    "signedOut": "You've been signed out."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "invalidCredentials": "Wrong email or password. Give it another go.",
+    "emailInUse": "An account with this email already exists.",
+    "emailNotConfirmed": "Please confirm your email first — check your inbox.",
+    "weakPassword": "Your password is too short. Use at least 6 characters.",
+    "rateLimited": "Too many attempts. Please wait a moment and try again.",
+    "network": "Can't reach Kept right now. Check your connection and try again."
+  }
+}
